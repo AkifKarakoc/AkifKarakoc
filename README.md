@@ -3,7 +3,7 @@
 Computer Engineering graduate from **Dokuz Eylül University** (Izmir, Türkiye).
 I turn AI models into apps people actually use: from training the model, to serving it through a backend, to shipping it in a mobile app.
 
-🔎 **Open to junior roles** in AI/ML, backend and mobile development (Izmir · hybrid · remote).
+🔎 **Open to junior roles** in AI/ML, backend and mobile development (Izmir · open to relocation · hybrid · remote).
 
 ---
 
